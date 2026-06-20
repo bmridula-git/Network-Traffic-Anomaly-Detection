@@ -4,7 +4,7 @@
 
 This project demonstrates a simple machine learning approach for classifying network traffic as either normal or anomalous. It is a simplified implementation created for learning and portfolio purposes.
 
-## Technologies Used
+## Programming Libraries used
 
 * Python
 * Pandas
