@@ -31,21 +31,23 @@ A client-server prototype was implemented to simulate real-time intrusion detect
 
 The client sends network traffic features to the detection server through a TCP connection. The server processes the received features using the selected detection model and returns a classification:
 
-- NORMAL
-- ATTACK
+- `NORMAL`
+- `ATTACK`
 
 This demonstrates the integration of machine learning with a real-time network communication workflow.
 
 ## Workflow
 
-[Project Workflow](workflow.png)
+[Project Workflow](screenshots/workflow.png)
 
 ## Project Structure
 
+```text
 Network-Traffic-Anomaly-Detection/
 ├── README.md
-└── workflow.png
-
+└── screenshots/
+    └── workflow.png
+```
 ## Note
 
 This is an academic project. Datasets and complete implementation details have not been included.
