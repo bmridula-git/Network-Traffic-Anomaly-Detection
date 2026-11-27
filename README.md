@@ -1,47 +1,53 @@
-# Network Traffic Anomaly Detection
+# Machine Learning-Based Network Intrusion Detection
 
 ## Overview
 
-This project demonstrates a simple machine learning approach for classifying network traffic as either normal or anomalous. It is a simplified implementation created for learning and portfolio purposes.
+A machine learning-based Intrusion Detection System (IDS) developed to identify and classify network traffic as **Normal** or **Attack**.
 
-## Programming Libraries used
+The project covers network traffic analysis, data preprocessing, machine learning classification, model evaluation, and a real-time client-server detection prototype.
 
-* Python
-* Pandas
-* NumPy
-* Scikit-learn
+## Technologies
+
+- Python
+- Pandas & NumPy
+- Scikit-learn
+- MLP Neural Network
+- TCP Socket Programming
+
+## Key Components
+
+- Exploratory analysis of network traffic and feature relationships
+- Preprocessing and encoding of network traffic features
+- Machine learning-based intrusion classification
+- Random Forest and Decision Tree models
+- Multi-Layer Perceptron (MLP) neural network
+- Model evaluation using accuracy, precision, recall and F1-score
+- Comparative analysis of different detection approaches
+- Real-time client-server communication for traffic classification
+
+## Real-Time IDS Prototype
+
+A client-server prototype was implemented to simulate real-time intrusion detection.
+
+The client sends network traffic features to the detection server through a TCP connection. The server processes the received features using the selected detection model and returns a classification:
+
+- NORMAL
+- ATTACK
+
+This demonstrates the integration of machine learning with a real-time network communication workflow.
 
 ## Workflow
 
-![Project Workflow](screenshots/workflow.png)
+[Project Workflow](screenshots/workflow.png)
 
-## Files
+## Project Structure
 
-* `demo.py` - Demonstration script
-* `requirements.txt` - Required Python libraries
-* `screenshots/` - Project images
-
-## How to Run
-
-1. Install the required packages.
-
-```
-pip install -r requirements.txt
-```
-
-2. Run the demo.
-
-```
-python demo.py
-```
-
-## Output
-
-The model predicts whether the given network traffic is:
-
-* Normal Network Activity
-* Potential Attack Detected
+text
+Network-Traffic-Anomaly-Detection/
+├── demo.py
+├── requirements.txt
+└── screenshots/
 
 ## Note
 
-This repository contains a simplified demonstration project. Datasets and complete implementation details have not been included.
+This is an academic project. Datasets and complete implementation details have not been included.
