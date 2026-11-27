@@ -40,13 +40,18 @@ This demonstrates the integration of machine learning with a real-time network c
 
 [Project Workflow](screenshots/workflow.png)
 
+## Architecture
+
+[IDS Architecture](screenshots/ids-architecture.png)
+
 ## Project Structure
 
 ```text
 Network-Traffic-Anomaly-Detection/
 ├── README.md
 └── screenshots/
-    └── workflow.png
+    ├── workflow.png
+    └── ids-architecture.png
 ```
 ## Note
 
