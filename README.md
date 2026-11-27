@@ -38,15 +38,13 @@ This demonstrates the integration of machine learning with a real-time network c
 
 ## Workflow
 
-[Project Workflow](screenshots/workflow.png)
+[Project Workflow](workflow.png)
 
 ## Project Structure
 
-text
 Network-Traffic-Anomaly-Detection/
-├── demo.py
-├── requirements.txt
-└── screenshots/
+├── README.md
+└── workflow.png
 
 ## Note
 
